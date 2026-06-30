@@ -83,7 +83,7 @@ A differenza di Cowork (che resta dentro una cartella isolata), qui Claude ha ac
 
 **Tre modalità di lavoro** (si scelgono da un menu vicino al pulsante di invio):
 - **Ask** — Claude propone ogni modifica e aspetta che tu la approvi, una per una
-- **Code** — applica da solo le modifiche ai file, ma chiede conferma prima di eseguire comandi nel terminale
+- **Auto** — applica da solo le modifiche ai file, ma chiede conferma prima di eseguire comandi nel terminale
 - **Plan** — prima ti spiega tutto il suo piano, senza toccare nulla; tu lo leggi, e solo dopo che lo approvi Claude inizia a lavorare
 
 **Dove lavora**
